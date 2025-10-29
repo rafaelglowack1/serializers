@@ -20,8 +20,3 @@ django-debug-toolbar = "^4.4.6"
 [build-system]
 requires = ["poetry-core"]
 build-backend = "poetry.core.masonry.api"
-
-[dependency-groups]
-dev = [
-    "django-extensions (<4.0.0)"
-]
