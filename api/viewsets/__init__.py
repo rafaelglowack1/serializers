@@ -1,1 +1,1 @@
-from .product_viewset import ProductViewSet
+from .api_viewset import ProductViewSet
