@@ -42,7 +42,8 @@ INSTALLED_APPS = [
     "api",
     "debug_toolbar",
     "rest_framework.authtoken",
-]
+]# feito
+
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
